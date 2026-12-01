@@ -1,3 +1,11 @@
+pve-container (6.1.29+s390x1) trixie; urgency=medium
+
+  * s390x port, rebased onto 6.1.29:
+    - allow s390x containers (architecture s390x, ELF machine detection).
+    - setup: fall back to the host architecture.
+
+ -- Yvan Janssens <yvanj@cyber.gent>  Tue, 01 Dec 2026 11:14:56 +0000
+
 pve-container (6.1.29) trixie; urgency=medium
 
   * networking: don't apply container environment variables when attaching
